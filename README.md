@@ -1,23 +1,27 @@
 # NYC Taxi Data Analysis with PySpark & Databricks
 
 ## Overview
-An end-to-end data engineering project processing 10+ million records of NYC Yellow Taxi data using PySpark on Databricks. This project demonstrates scalable data ingestion, transformation with the PySpark DataFrame API, and visualization.
+An end-to-end data engineering project processing 2.96 million records of NYC Yellow Taxi data using PySpark on Databricks. This project demonstrates scalable data ingestion, transformation with the PySpark DataFrame API, and business intelligence.
+
+## Current Progress
+✅ Data ingestion from Parquet files  
+✅ Data quality validation and cleaning  
+✅ Feature engineering (trip duration, time features, speed calculation)  
+✅ Business analysis (revenue patterns, popular routes)  
 
 ## Tech Stack
 - **Processing:** Databricks, PySpark
 - **Language:** Python
-- **Storage:** Delta Lake
-- **Visualization:** Power BI
-- **Orchestration:** (Will be added in Azure Project)
-
-## Architecture
-[You will add a diagram here later]
+- **Data Source:** NYC TLC Trip Record Data
+- **Visualization:** (Next Phase)
 
 ## Key Features
-- Data cleaning and validation on large-scale dataset.
-- Feature engineering (trip duration, time bins).
-- Aggregations for business intelligence.
-- Delta Lake for efficient storage.
+- Data quality checks and validation
+- Feature engineering on large-scale dataset
+- Business intelligence aggregations
+- PySpark optimizations
 
-## Dashboard
-[You will add a screenshot of your Power BI dashboard here]
+## Next Steps
+- [ ] Connect Power BI for visualization
+- [ ] Write transformed data to Delta Lake
+- [ ] Build automated pipeline
