@@ -19,8 +19,14 @@
 - Business analysis using groupBy and aggregations
 
 ## Sample Insights Found:
-- Peak revenue hours: 5
-- Most popular route: 237
+- Peak revenue hours: 17
+- Most popular route:
+- +------------+------------+----------+
+|PULocationID|DOLocationID|trip_count|
++------------+------------+----------+
+|         237|         236|     21641|
++------------+------------+----------+
+
 - Data quality issues resolved:Filtered out invalid trips (negative distance/fare, or negative duration) and Removed trips with zero duration.
 
 ## Code Snippet - Key Transformation:
